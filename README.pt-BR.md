@@ -14,7 +14,9 @@ Observe limiares e respeite regras locais de acesso e rituais.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2355/actions).
 
